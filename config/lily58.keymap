@@ -199,13 +199,13 @@ MO_TOG(NUM)	&hm LCTRL A	&hm LALT S	&hm LGUI D		&hms LSHFT F		&kp G										&kp 
 			display-name = "Num Pad";
 //	-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 //	|			|			|	{		|	RGB Tog	|	}		|	FX Prv  |									|	FX Nxt	|	/		|	*		|	+		|	-		|	⌃ ⌥ ⌦	|
-//	|			|	To KB	|	HOME	|	⬆		|	END		|	PGUP	|									|	\		|	7		|	8		|	9		|	0		|	To QW	|
+//	|			|	To KB	|	HOME	|	⬆		|	END		|	PGUP	|									|	\		|	7		|	8		|	9		|	0		|	-	|
 //	|	CAPS	|	To QW	|	⬅		|	⬇		|	⮕		|	To QW	|									|	`		|	4		|	5		|	6		|	=		|	None	|
 //	| CapsWord	|	To FN	|	[		|	⬇		|	]		|	PGDN	|			|			|			|	.		|	1		|	2		|	3		|	ENTER	|	To QW	|
 //										|			|			|			|			|			|			|			|			|			|
 			bindings = <
 &trans		&trans		&kp LBRC	&rgb_ug RGB_TOG	&kp RBRC	&rgb_ug RGB_EFR				&rgb_ug RGB_EFF	&kp FSLH	&kp STAR	&kp PLUS	&kp MINUS	&kp LC(LA(DEL))
-&trans		&to_kb_c	&kp HOME	&kp UP			&kp END		&kp PG_UP					&kp BSLH		&kp N7		&kp N8		&kp N9		&kp N0		&to_qw_c
+&trans		&to_kb_c	&kp HOME	&kp UP			&kp END		&kp PG_UP					&kp BSLH		&kp N7		&kp N8		&kp N9		&kp N0		&kp MINUS
 &kp CAPS	&to_qw_c	&kp LEFT	&kp DOWN		&kp RIGHT	&to_qw_c					&kp GRAVE		&kp N4		&kp N5		&kp N6		&kp EQUAL	&none
 &caps_word	&to_func_c	&kp LBKT	&kp DOWN		&kp RBKT	&kp PG_DN	&trans	&trans	&kp DOT			&kp N1		&kp N2		&kp N3		&kp RET		&to_qw_c
 									&trans			&trans		&trans		&trans	&trans	&trans			&trans		&trans
